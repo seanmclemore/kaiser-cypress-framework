@@ -1,0 +1,115 @@
+[
+  {
+  "name":"Personal Preferences","EN":"Personal Preferences","ES":"Preferencias personales"
+  },
+
+  {
+    "name":"Sign-in / Access","EN":"Sign-in / Access","ES":"Iniciar sesión/Acceder"
+  },
+  {
+    "name":"Using the App","EN":"Using the App","ES":"Cómo usar la aplicación"
+  },
+  {
+    "name":"Test Results","EN":"Test Results","ES":"Resultados de la prueba"
+  },
+
+  {
+    "name":"COVID-19COVID-19","ES":"COVID-19"
+  },
+  {
+    "name":"Video Visits","EN":"Video Visits","ES":"Consultas por video"
+  },
+  {
+    "name":"Appointments","EN":"Appointments","ES":"Citas"
+  },
+  {
+    "name":"Notifications","EN":"Notifications","ES":"Notificationes"
+  },
+  {
+    "name":"Message My Doctor","EN":"Message My Doctor","ES":"Enviar un mensaje a mi mêdico"
+  },
+  {
+    "name":"Prescriptions and refills","EN":"Prescriptions and refills","ES":"Medicamentos y resurtido"
+  },
+
+
+
+
+  {
+    "name":"Unable to Sign in","EN":"Unable to Sign in","ES":"No se puede iniciar sesión"
+  },
+  {
+   "name":"Face ID / Touch ID","EN":"Face ID / Touch ID","ES":"Reconocimiento facial / Identificación táctil"
+  },
+  {
+    "name":"Manage my family's care","EN":"Manage my family's care","ES":"Administrar la atención médica de otra persona"
+   },
+
+
+
+   {
+    "name":"Choose a doctor","EN":"Choose a doctor","ES":"Elegir un médico"
+   },
+   {
+    "name":"Submit online Questionnaires (E-Visits)","EN":"Submit online Questionnaires (E-Visits)","ES":"Enviar cuestionarios en línea (consulta electrónica)"
+   },
+   {
+    "name":"Update the App","EN":"Update the App","ES":"Actualizar la aplicación"
+   },
+   {
+    "name":"Read a message from my Doctor","EN":"Read a message from my Doctor","ES":"Leer un mensaje de mi médico"
+   },
+
+
+
+   {
+    "name":"Print Test Results","EN":"Print Test Results","ES":"Imprimir resultados de la prueba"
+   },
+   {
+    "name":"View my test results","EN":"View my test results","ES":"Ver mis resultados de la prueba"
+   },
+
+
+   {
+    "name":"COVID Vaccine Appointment","EN":"COVID Vaccine Appointment","ES":"Cita para la vacuna contra el COVID"
+   },
+   {
+    "name":"COVID Tests and Results","EN":"COVID Tests and Results","ES":"Pruebas de COVID y resultados"
+   },
+   {
+    "name":"COVID Record","EN":"COVID Record","ES":"Registro de COVID"
+   },
+
+   
+   {
+    "name":"","EN":"","ES":""
+   },
+   {
+    "name":"","EN":"","ES":""
+   },
+   {
+    "name":"","EN":"","ES":""
+   },
+   {
+    "name":"","EN":"","ES":""
+   },
+   {
+    "name":"","EN":"","ES":""
+   },
+   {
+    "name":"","EN":"","ES":""
+   },
+   {
+    "name":"","EN":"","ES":""
+   },
+   {
+    "name":"","EN":"","ES":""
+   },
+   {
+    "name":"","EN":"","ES":""
+   },
+
+  {
+"name":"How do I update my information?","EN":"How do I update my information?","ES":"¿Cómo actualizo mis datos personales?"
+  }
+]

@@ -1,0 +1,32 @@
+[
+    {
+  "faq":"How do I update my personal information?",
+  "faq_ES":"¿Cómo actualizo mis datos personales?",
+"content_ES": [
+ "Para actualizar sus datos personales, vaya a Información de contacto a través de este ", 
+  "Si usted necesita ayuda, comuníquese con Servicio a los miembros al 800-464-4000.",
+"Si todavía necesita ayuda, regrese a la página anterior y envíenos un mensaje."
+],
+"content_EN": [
+"To update your personal information, go to Contact Information from this",
+"If you need help, contact Member Services at 800-464-4000.",
+"If you still need help, go back to the previous page and send us a message."
+]
+    },
+
+    {
+        "faq":"How do I update my name?",
+        "faq_ES":"¿Cómo actualizo mi nombre?",
+    "content_ES": [
+     "Por el momento, la aplicación My Doctor Online muestra su nombre legal. Usted podrá agregar el nombre que prefiera en una futura mejora de la aplicación.", 
+      "Lamentamos cualquier inconveniente que esto pueda ocasionar. Para actualizar cómo está escrito su nombre legal, comuníquese con Servicio a los miembros al 800-464-4000.",
+    "Si todavía necesita ayuda, regrese a la página anterior y envíenos un mensaje."
+    ],
+    "content_EN": [
+"Currently, our My Doctor Online app displays your legal name. You may be able to add your preferred name in a future enhancement. We apologize for any inconvenience this may cause. To update the spelling of your legal name, contact Member Services at 800-464-4000.",
+"If you still need help, go back to the previous page and send us a message."
+]  
+    }
+    
+    
+  ]
